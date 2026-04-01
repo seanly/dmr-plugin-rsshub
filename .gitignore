@@ -1,0 +1,25 @@
+# Binary (make build)
+dmr-plugin-rsshub
+
+# Cross-build artifacts (make cross-build)
+dmr-plugin-rsshub-linux-amd64
+dmr-plugin-rsshub-linux-arm64
+dmr-plugin-rsshub-darwin-amd64
+dmr-plugin-rsshub-darwin-arm64
+
+# Go
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+/vendor/
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
